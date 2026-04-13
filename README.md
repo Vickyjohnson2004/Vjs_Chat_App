@@ -98,3 +98,4 @@ npx expo start
 *And then scan the QR Code from your phone*
 ```
 # Vj-s_Chat_App
+# Vjs_Chat_App
